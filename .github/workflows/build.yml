@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o endless-regen-stone-red-1.20.1-fabric.zip
+      - run: echo "rootProject.name = 'endless-regen-stone-red'" >> settings.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
